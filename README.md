@@ -6,7 +6,7 @@
 
 # HTTP Security Headers & NCSC & UK GDPR Art. 32 Auditor
 
-[![CI](https://github.com/TAVARDT-UK/http-security-scanner-uk/actions/workflows/ci.yml/badge.svg)](https://github.com/TAVARDT-UK/http-security-scanner-uk/actions/workflows/ci.yml)
+[![CI](https://github.com/TAVARDT-UK/security-headers-ncsc-auditor/actions/workflows/ci.yml/badge.svg)](https://github.com/TAVARDT-UK/security-headers-ncsc-auditor/actions/workflows/ci.yml)
 [![TAVARDT Web Diagnostics](https://img.shields.io/badge/TAVARDT-Web%20Diagnostics-1e00ff.svg)](https://tools.tavardt.com/uk/security-headers-check/)
 [![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
@@ -56,7 +56,7 @@ jobs:
   http-security:
     runs-on: ubuntu-latest
     steps:
-      - uses: TAVARDT-UK/http-security-scanner-uk@v1
+      - uses: TAVARDT-UK/security-headers-ncsc-auditor@v1
         with:
           target: https://ag.tavardt.com/uk/
           strict: "true"
