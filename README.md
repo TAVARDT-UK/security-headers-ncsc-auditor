@@ -30,15 +30,15 @@ NCSC Cyber Essentials / Web Check guidance and UK GDPR Article 32 technical secu
 ## 2. Quick Start (Zero-Dependency CLI)
 
 ```bash
-python scanner.py https://ag.tavardt.com/uk/
-python scanner.py https://ag.tavardt.com/uk/ --markdown --strict
+python scanner.py https://your-site.co.uk
+python scanner.py https://your-site.co.uk --markdown --strict
 ```
 
 ```text
 ==============================================================
   TAVARDT: HTTP Security & NCSC & UK GDPR Art. 32 Auditor
 ==============================================================
-  Target: https://ag.tavardt.com/uk/
+  Target: https://your-site.co.uk
   Score:  [####################] 100/100 (Grade A+)
   Status: COMPLIANT (>= 80)
 ==============================================================
@@ -58,7 +58,7 @@ jobs:
     steps:
       - uses: TAVARDT-UK/security-headers-ncsc-auditor@v1
         with:
-          target: https://ag.tavardt.com/uk/
+          target: https://your-site.co.uk
           strict: "true"
           format: "markdown"
 ```
@@ -100,7 +100,7 @@ Add this GitHub Action with `strict: "true"` to post a Markdown scorecard and bl
 ## Useful Links
 
 * **Free Web Analyser:** https://tools.tavardt.com/uk/security-headers-check/
-* **Corporate Portal:** https://ag.tavardt.com/uk/
+* **Corporate Portal:** https://your-site.co.uk
 * **Technical Contact:** https://ag.tavardt.com/uk/contact/
 
 ***
