@@ -1,5 +1,5 @@
-name: "TAVARDT: HTTP Security & NCSC & UK GDPR Art. 32 Auditor"
-description: "Audits HTTP security headers against NCSC and UK GDPR Art. 32 controls."
+name: "TAVARDT: UK NCSC & GDPR Art. 32 HTTP Security Auditor"
+description: "Checks UK web apps for NCSC Cyber Essentials headers, 1-year HSTS, CSP, and server banner minimisation."
 author: "TAVARDT"
 branding:
   icon: "shield"
